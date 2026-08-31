@@ -6,10 +6,11 @@ Scraped from [wakigcc.com](https://wakigcc.com) (WooCommerce Store API).
 
 | File | Description |
 |------|-------------|
-| `WAKI_Products_Export.xlsx` | All products: SKU, English name, Arabic name, price, **embedded picture**, image URLs, links |
+| `WAKI_Products_Export.xlsx` | Styled catalog: Cover + Products (photos) + Arabic-only + Summary |
 | `WAKI_Products_Export.csv` | Same data without embedded images |
 | `products_merged.json` | Machine-readable merged rows |
 | `scrape_waki_products.py` | Re-runnable scraper |
+| `format_excel.py` | Rebuilds the styled Excel from merged JSON + images |
 
 Full-resolution product images are also available as `WAKI_Product_Images.zip` in the agent artifacts folder (too large for git).
 
