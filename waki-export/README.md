@@ -6,20 +6,30 @@ Scraped from [wakigcc.com](https://wakigcc.com).
 
 | Path | Description |
 |------|-------------|
-| `WAKI_Products_Export.xlsx` | Catalog data: SKU, English/Arabic names, price (no images inside) |
+| `WAKI_Products_Export.xlsx` | Catalog data: SKU, English/Arabic names, price |
+| `WAKI-Products-Photos/` | **Photos: one subfolder per product (SKU)** |
 | `WAKI_Products_Export.csv` | Same data as CSV |
-| `product-images/` | **All product photos, named by SKU** |
-| `product-images/INDEX.csv` | Maps each filename → SKU / names / source URL |
 
-## Image naming (`product-images/`)
+## Photo folder layout
 
-- Primary photo: `SKU.jpg` (or `.jpeg` / `.png`)
-- Extra photos: `SKU_2.jpg`, `SKU_3.jpg`, …
-- One item with no SKU on the site: `NO-SKU-10665.jpg`
+```
+WAKI-Products-Photos/
+  INDEX.csv
+  README.txt
+  WK-AB-50000246/
+    01.jpg          ← primary
+    02.jpg
+    03.jpg
+    product-info.txt
+  CUP-SET-A-V1/
+    01.jpg
+    02.jpg
+    …
+```
 
-Examples: `WK-AB-50000246.jpg`, `CUP-SET-A-V1_2.jpg`, `MARVO-CS20.jpg`
+Each product SKU is its own folder; all of that product’s pictures are inside it (numbered `01`, `02`, `03`, …).
 
 ## Coverage
 
-- 153 products in Excel
-- 470 image files in `product-images/`
+- 153 product folders
+- 470 photo files
