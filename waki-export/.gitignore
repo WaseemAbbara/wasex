@@ -3,7 +3,8 @@ thumbs/
 WAKI_Product_Images.zip
 WAKI_Product_Images_by_SKU.zip
 WAKI-Products-Photos.zip
+WAKI-Products-Photos.z01
 products_en.json
 products_ar.json
-# flat layout superseded by WAKI-Products-Photos/<SKU>/
 product-images/
+_zip_stage_*/
