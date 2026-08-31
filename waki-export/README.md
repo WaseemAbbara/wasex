@@ -1,24 +1,25 @@
 # WAKI GCC product export
 
-Scraped from [wakigcc.com](https://wakigcc.com) (WooCommerce Store API).
+Scraped from [wakigcc.com](https://wakigcc.com).
 
 ## Deliverables
 
-| File | Description |
+| Path | Description |
 |------|-------------|
-| `WAKI_Products_Export.xlsx` | Styled catalog: Cover + Products (photos) + Arabic-only + Summary |
-| `WAKI_Products_Export.csv` | Same data without embedded images |
-| `products_merged.json` | Machine-readable merged rows |
-| `scrape_waki_products.py` | Re-runnable scraper |
-| `format_excel.py` | Rebuilds the styled Excel from merged JSON + images |
+| `WAKI_Products_Export.xlsx` | Catalog data: SKU, English/Arabic names, price (no images inside) |
+| `WAKI_Products_Export.csv` | Same data as CSV |
+| `product-images/` | **All product photos, named by SKU** |
+| `product-images/INDEX.csv` | Maps each filename → SKU / names / source URL |
 
-Full-resolution product images are also available as `WAKI_Product_Images.zip` in the agent artifacts folder (too large for git).
+## Image naming (`product-images/`)
+
+- Primary photo: `SKU.jpg` (or `.jpeg` / `.png`)
+- Extra photos: `SKU_2.jpg`, `SKU_3.jpg`, …
+- One item with no SKU on the site: `NO-SKU-10665.jpg`
+
+Examples: `WK-AB-50000246.jpg`, `CUP-SET-A-V1_2.jpg`, `MARVO-CS20.jpg`
 
 ## Coverage
 
-- **142** English catalog products
-- **153** Arabic catalog products
-- **153** Excel rows (SKU-matched union; Arabic-only SKUs kept as separate rows)
-- Every row has at least one product image
-
-Arabic-only rows (no English product with the same SKU) are listed on the **Arabic-only SKUs** sheet.
+- 153 products in Excel
+- 470 image files in `product-images/`
